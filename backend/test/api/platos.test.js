@@ -1,8 +1,7 @@
 
 const request = require('supertest'); // Cliente HTTP para pruebas
-const config = require('../../src/config');
 const { createApp } = require('../../src/app');
-const { MongoContext } = require('../../src/db/mongoContext');
+const { createContext } = require('../helpers/context');
 
 let app;
 let context;
@@ -16,8 +15,8 @@ const PLATO_PRUEBA = {
 };
 
 beforeAll(async () => {
-  // Conexión real a la base de datos MongoDB Atlas
-  context = await MongoContext.connect(config.mongoUri, config.mongoDbName);
+  // Contexto aislado de pruebas
+  context = createContext();
   app = createApp({ context });
 
   // Limpieza por si quedó un plato de una ejecución anterior
@@ -41,7 +40,7 @@ afterAll(async () => {
   }
 });
 
-describe('Platos API (Conexión Real a Base de Datos)', () => {
+describe('Platos API (datos aislados)', () => {
 
   // Listar platos devuelve status 200
   test('GET /api/v1/platos debe retornar status 200 y formato JSON', async () => {

@@ -37,7 +37,14 @@ function errorHandler(error, req, res, _next) {
       ? 'El cuerpo de la solicitud debe contener JSON válido.'
       : message;
 
-  console.error(`[${status}] ${req.method} ${req.originalUrl} - ${error.stack || error.message}`);
+  // Los errores 4xx son respuestas esperadas ante solicitudes inválidas.
+  // Evitar imprimir sus trazas completas, especialmente durante las pruebas.
+  // Los errores 5xx siguen registrándose para facilitar su diagnóstico.
+  if (status >= 500) {
+    console.error(`[${status}] ${req.method} ${req.originalUrl} - ${error.stack || error.message}`);
+  } else if (process.env.LOG_HTTP_4XX === 'true' && process.env.NODE_ENV !== 'test') {
+    console.warn(`[${status}] ${req.method} ${req.originalUrl} - ${error.message}`);
+  }
 
   if (/^\/api\/v1(?:\/|$)/i.test(req.path)) {
     return res.status(status).json({

@@ -15,7 +15,7 @@ function numeroDesdeObjeto(value) {
   if (typeof value.toNumber === 'function') {
     try {
       return normalizarNumero(value.toNumber());
-    } catch (_error) {
+    } catch {
       // Continúa con toString().
     }
   }

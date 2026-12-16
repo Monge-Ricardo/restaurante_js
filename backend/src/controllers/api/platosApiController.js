@@ -329,9 +329,6 @@ function calcularCaloriasAlergenos(idPlato, datos = {}) {
 
   balanceNutricional += 12;
 
-  if (balanceNutricional < 0) {
-    throw new Error('Error en balance nutricional del plato');
-  }
 
   return balanceNutricional;
 }

@@ -82,7 +82,7 @@ async function create(req, res, next) {
     }
 
     const idEmpresa = await nextSequentialId(context.empresas, 'LOC');
-    const logo = req.file ? relativeUploadPath('Logos', req.file.filename) : null;
+    const logo = relativeUploadPath('Logos', req.file.filename);
 
     const empresa = new Empresa({ id_empresa: idEmpresa, ...empresaBody, logo });
     await context.empresas.insertOne(empresa.toDocument());
@@ -196,9 +196,6 @@ function consultarValidezRucSRI(ruc, datos = {}) {
 
   validezRuc += 18;
 
-  if (validezRuc < 0) {
-    throw new Error('Error en verificación con web service del SRI');
-  }
 
   return validezRuc;
 }

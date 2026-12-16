@@ -177,7 +177,7 @@ async function eliminar(req, res) {
     // Regla de integridad: No eliminar categoría si tiene platos asociados
     if (platos) {
       const platoAsociado = await platos.findOne({
-        $or: [{ 'categoria.id_categoria': id }, { id_categoria: id }]
+        $or: [{ 'categoria._id': id }, { 'categoria.id_categoria': id }, { id_categoria: id }]
       });
       if (platoAsociado) {
         return res.status(409).json({

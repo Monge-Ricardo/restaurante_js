@@ -1,13 +1,11 @@
 'use strict';
 
 const request = require('supertest');
-const config = require('../../src/config');
-const { MongoContext } = require('../../src/db/mongoContext');
+const { createContext } = require('../helpers/context');
 const { createApp } = require('../../src/app');
 
 jest.setTimeout(30000);
 
-const databaseName = process.env.MONGODB_DB || 'Restaurante_GR07';
 const coleccionesPrueba = ['facturas', 'clientes', 'empresas', 'empleados', 'platos'];
 let context;
 let app;
@@ -55,16 +53,7 @@ async function crearReferencias() {
 
 describe('API REST de facturación', () => {
   beforeAll(async () => {
-    const uri = process.env.MONGODB_URI;
-
-    if (config.isProduction) {
-      throw new Error('Las pruebas de facturación no se pueden ejecutar en producción.');
-    }
-    if (!uri) {
-      throw new Error('Configura MONGODB_URI con la URI de MongoDB para pruebas.');
-    }
-
-    context = await MongoContext.connect(uri, databaseName);
+    context = createContext();
     app = createApp({ context });
   });
 

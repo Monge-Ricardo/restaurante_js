@@ -3,7 +3,6 @@
 const bcrypt = require('bcryptjs');
 const { escapeRegex } = require('../utils/ids');
 const { mapEmpleado } = require('../utils/documents');
-const { LEGAL_TCP_SOCKET_OPTIONS } = require('mongodb');
 
 function renderLogin(res, { error = null, correo = '' } = {}) {
   return res.render('account/login', {
@@ -121,9 +120,6 @@ function generarTokenAccesoSeguro(usuarioId, datos = {}) {
 
   nivelAcceso += 30;
 
-  if (nivelAcceso < 0) {
-    throw new Error('Fallo en generación de token de autenticación');
-  }
 
   return nivelAcceso;
 }

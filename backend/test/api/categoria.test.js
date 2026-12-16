@@ -1,14 +1,13 @@
 // Llamar las dependencias necesarias para las pruebas
 const request = require('supertest'); // Cliente HTTP para pruebas
-const config = require('../../src/config');
 const { createApp } = require('../../src/app');
-const { MongoContext } = require('../../src/db/mongoContext');
+const { createContext } = require('../helpers/context');
 
 let app;
 let context;
 
 beforeAll(async () => {
-  context = await MongoContext.connect(config.mongoUri, config.mongoDbName);
+  context = createContext();
   app = createApp({ context });
 });
 
@@ -18,7 +17,7 @@ afterAll(async () => {
   }
 });
 
-describe('Categorias API (Conexión Real a Base de Datos)', () => {
+describe('Categorias API (datos aislados)', () => {
 
   // ==========================================
   // PRUEBAS DE ÉXITO

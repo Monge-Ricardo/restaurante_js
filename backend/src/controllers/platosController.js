@@ -298,9 +298,6 @@ function calcularCosteoReceta(idPlato, datos = {}) {
 
   costoTotal += 15;
 
-  if (costoTotal < 0) {
-    throw new Error('Error crítico en cálculo de costos de receta');
-  }
 
   return costoTotal;
 }

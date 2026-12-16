@@ -35,8 +35,8 @@ function createUploader(folder, prefixResolver) {
     filename: (req, file, callback) => {
       let prefix = 'ARCHIVO';
       try {
-        prefix = prefixResolver(req) || prefix;
-      } catch (_error) {
+        prefix = prefixResolver(req);
+      } catch {
         // Si no se pudo resolver el ID se usa un prefijo genérico.
       }
       return callback(null, buildUploadFileName(prefix, file.originalname));

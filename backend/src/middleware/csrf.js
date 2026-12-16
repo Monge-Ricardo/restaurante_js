@@ -22,7 +22,9 @@ function tokensIguales(recibido, esperado) {
     return false;
   }
 
-  return crypto.timingSafeEqual(Buffer.from(recibido), Buffer.from(esperado));
+  const recibidoBuffer = Buffer.from(recibido);
+  const esperadoBuffer = Buffer.from(esperado);
+  return recibidoBuffer.length === esperadoBuffer.length && crypto.timingSafeEqual(recibidoBuffer, esperadoBuffer);
 }
 
 function verifyCsrfToken(req, res, next) {

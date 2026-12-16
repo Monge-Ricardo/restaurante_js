@@ -29,9 +29,7 @@ function verifyMultipartCsrf(req, res, next) {
     if (!error) return next();
     if (!req.file) return next(error);
 
-    return removeUploadedFile(req.file)
-      .catch(() => {})
-      .finally(() => next(error));
+    return removeUploadedFile(req.file).then(() => next(error));
   });
 }
 

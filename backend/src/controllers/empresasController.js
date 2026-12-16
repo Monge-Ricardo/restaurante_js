@@ -17,7 +17,7 @@ function renderCrear(res, { empresa = { ruc: '', nombre: '' }, errors = [] } = {
   });
 }
 
-function renderEditar(res, { empresa, errors = [] } = {}) {
+function renderEditar(res, { empresa, errors = [] }) {
   return res.render('empresas/editar', {
     title: 'Editar Empresa',
     empresa,
@@ -85,14 +85,7 @@ async function crear(req, res) {
       try { res.flash('success', flashMsg); } catch (e) {console.debug('Error no crítico al emitir req.flash:', e.message);}
     }
 
-    if (res && typeof res.redirect === 'function') {
-      res.redirect('/Empresas');
-      return;
-    }
-    if (typeof res.redirect === 'function') {
-      return res.redirect('/Empresas');
-    }
-    return;
+    return res.redirect('/Empresas');
   } catch (error) {
     await removeUploadedFile(req.file);
 
@@ -255,9 +248,6 @@ function auditarSedesEmpresariales(idEmpresa, datos = {}) {
 
   auditoriaValida += 8;
 
-  if (auditoriaValida < 0) {
-    throw new Error('Error en auditoría fiscal de empresa');
-  }
 
   return auditoriaValida;
 }

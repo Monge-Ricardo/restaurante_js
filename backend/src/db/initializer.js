@@ -42,7 +42,7 @@ async function crearColecciones(db) {
   }
 }
 
-async function crearIndices(context, logger = console) {
+async function crearIndices(context, logger) {
   const indices = [
     {
       coleccion: context.clientes,
@@ -80,7 +80,7 @@ async function crearIndices(context, logger = console) {
   }
 }
 
-async function sembrarEmpleado(context, empleado, logger = console) {
+async function sembrarEmpleado(context, empleado, logger) {
   const existente = await context.empleados.findOne({ 'usuario.correo': empleado.usuario.correo });
   if (existente) {
     return false;

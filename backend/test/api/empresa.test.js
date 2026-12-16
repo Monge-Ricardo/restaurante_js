@@ -1,13 +1,12 @@
 const request = require('supertest');
-const config = require('../../src/config');
 const { createApp } = require('../../src/app');
-const { MongoContext } = require('../../src/db/mongoContext');
+const { createContext } = require('../helpers/context');
 
 let app;
 let context;
 
 beforeAll(async () => {
-  context = await MongoContext.connect(config.mongoUri, config.mongoDbName);
+  context = createContext();
   app = createApp({ context });
 });
 
@@ -17,7 +16,7 @@ afterAll(async () => {
   }
 });
 
-describe('Empresas API (Conexión Real a Base de Datos)', () => {
+describe('Empresas API (datos aislados)', () => {
   test('GET /api/v1/empresas debe retornar status 200 y formato JSON', async () => {
     const res = await request(app).get('/api/v1/empresas');
     expect(res.statusCode).toBe(200);

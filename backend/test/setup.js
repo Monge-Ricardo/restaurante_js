@@ -1,0 +1,10 @@
+'use strict';
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const config = require('../src/config');
+const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'restaurante-test-'));
+config.uploadsDir = path.join(directory, 'uploads');
+config.logsDir = path.join(directory, 'logs');
+afterAll(() => fs.rmSync(directory, { recursive: true, force: true }));
+afterEach(() => jest.restoreAllMocks());
