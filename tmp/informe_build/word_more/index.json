@@ -1,0 +1,992 @@
+[
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/1000000100000419000001C1F30633A2.png",
+    "image": "tmp/informe_build/word_more/000.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000005220000025967D7BD51.png",
+    "image": "tmp/informe_build/word_more/001.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/100000010000050400000222713E8980.png",
+    "image": "tmp/informe_build/word_more/002.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/100000010000042A00000168FDF982E1.png",
+    "image": "tmp/informe_build/word_more/003.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000005560000018B81AC2324.png",
+    "image": "tmp/informe_build/word_more/004.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000005180000011F252D4DB3.png",
+    "image": "tmp/informe_build/word_more/005.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000002EE000001554CC0518B.png",
+    "image": "tmp/informe_build/word_more/006.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000005040000022251F42E56.png",
+    "image": "tmp/informe_build/word_more/007.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/1000000100000534000001C7B5713087.png",
+    "image": "tmp/informe_build/word_more/008.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000002DF000000DC827DAE87.png",
+    "image": "tmp/informe_build/word_more/009.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000003560000019B6BD83C1C.png",
+    "image": "tmp/informe_build/word_more/010.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/100000010000052700000254DDE8F130.png",
+    "image": "tmp/informe_build/word_more/011.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/100000010000052200000259ECB1BAC2.png",
+    "image": "tmp/informe_build/word_more/012.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000003E40000021A2BED7BEB.png",
+    "image": "tmp/informe_build/word_more/013.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/100000010000032E000000D31A20C160.png",
+    "image": "tmp/informe_build/word_more/014.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000003E40000021A75B7C6FB.png",
+    "image": "tmp/informe_build/word_more/015.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/1000000100000522000001846AD58B5B.png",
+    "image": "tmp/informe_build/word_more/016.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000002C9000000F8A6C3C8D2.png",
+    "image": "tmp/informe_build/word_more/017.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000005190000010F50415340.png",
+    "image": "tmp/informe_build/word_more/018.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000002F200000139915DE7DD.png",
+    "image": "tmp/informe_build/word_more/019.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/ObandoAlejandro_EvalucionTecnica.odt",
+    "member": "Pictures/10000001000002ED000001642911C89C.png",
+    "image": "tmp/informe_build/word_more/020.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/1000000100000416000002600831A759.png",
+    "image": "tmp/informe_build/word_more/021.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/10000001000004150000024ADBCDA12A.png",
+    "image": "tmp/informe_build/word_more/022.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/10000001000003CF000001DE28C2A2C5.png",
+    "image": "tmp/informe_build/word_more/023.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/100000010000054A0000026B73CCB9D4.png",
+    "image": "tmp/informe_build/word_more/024.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/100000010000041E00000255439C6E68.png",
+    "image": "tmp/informe_build/word_more/025.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/10000001000005330000023478B10488.png",
+    "image": "tmp/informe_build/word_more/026.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/100000010000041A000002066ADFBBAE.png",
+    "image": "tmp/informe_build/word_more/027.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/10000001000005260000025085EAF0B5.png",
+    "image": "tmp/informe_build/word_more/028.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/1000000100000526000002508C87C7AE.png",
+    "image": "tmp/informe_build/word_more/029.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/10000001000004070000025B8851EB44.png",
+    "image": "tmp/informe_build/word_more/030.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/1000000100000415000002642263D571.png",
+    "image": "tmp/informe_build/word_more/031.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/10000001000003BF000001E2FFB22919.png",
+    "image": "tmp/informe_build/word_more/032.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/100000010000052600000250D36782A3.png",
+    "image": "tmp/informe_build/word_more/033.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/10000001000003F50000020535F33CB3.png",
+    "image": "tmp/informe_build/word_more/034.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/1000000100000526000002504F7B9375.png",
+    "image": "tmp/informe_build/word_more/035.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido_final_9_pruebas_ajustado.odt",
+    "member": "Pictures/10000001000005260000025057FAA257.png",
+    "image": "tmp/informe_build/word_more/036.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido.odt",
+    "member": "Pictures/100000010000054A00000204780DCA63.png",
+    "image": "tmp/informe_build/word_more/037.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado_Corregido.odt",
+    "member": "Pictures/10000001000004070000025B87D297B9.png",
+    "image": "tmp/informe_build/word_more/038.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado.docx",
+    "member": "word/media/image2.png",
+    "image": "tmp/informe_build/word_more/039.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado.docx",
+    "member": "word/media/image3.png",
+    "image": "tmp/informe_build/word_more/040.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado.docx",
+    "member": "word/media/image4.png",
+    "image": "tmp/informe_build/word_more/041.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado.docx",
+    "member": "word/media/image5.png",
+    "image": "tmp/informe_build/word_more/042.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado.docx",
+    "member": "word/media/image6.png",
+    "image": "tmp/informe_build/word_more/043.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado.docx",
+    "member": "word/media/image7.png",
+    "image": "tmp/informe_build/word_more/044.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado.docx",
+    "member": "word/media/image8.png",
+    "image": "tmp/informe_build/word_more/045.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Deber2Pruebas/informe_LABORATORIO_completado.docx",
+    "member": "word/media/image9.png",
+    "image": "tmp/informe_build/word_more/046.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/10000001000003ED00000238836AC33E.png",
+    "image": "tmp/informe_build/word_more/047.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/100000010000052E00000264F9A1C266.png",
+    "image": "tmp/informe_build/word_more/048.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/10000001000005560000026DC0D3A483.png",
+    "image": "tmp/informe_build/word_more/049.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/10000001000005560000026D125DF947.png",
+    "image": "tmp/informe_build/word_more/050.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/10000001000004110000025DCBB0866F.png",
+    "image": "tmp/informe_build/word_more/051.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/1000000100000556000001E3E4AAB317.png",
+    "image": "tmp/informe_build/word_more/052.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/10000001000004110000025D26EF6555.png",
+    "image": "tmp/informe_build/word_more/053.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/100000010000052E00000264777DA484.png",
+    "image": "tmp/informe_build/word_more/054.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/10000001000004110000025D614F60E2.png",
+    "image": "tmp/informe_build/word_more/055.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/1000000100000375000002212DBF2947.png",
+    "image": "tmp/informe_build/word_more/056.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/10000001000004F1000001F4BD4FB0DB.png",
+    "image": "tmp/informe_build/word_more/057.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/informe_ALejandro.odt",
+    "member": "Pictures/10000001000004F1000001F480445B8D.png",
+    "image": "tmp/informe_build/word_more/058.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/ObandoAlejandro_Actividad3.odt",
+    "member": "Pictures/100000010000055600000262E88D075A.png",
+    "image": "tmp/informe_build/word_more/059.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/ObandoAlejandro_Actividad3.odt",
+    "member": "Pictures/100000010000055600000262671E9BB0.png",
+    "image": "tmp/informe_build/word_more/060.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/ObandoAlejandro_Actividad3.odt",
+    "member": "Pictures/100000010000055600000262462AA3D8.png",
+    "image": "tmp/informe_build/word_more/061.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/ObandoAlejandro_Actividad3.odt",
+    "member": "Pictures/100000010000055600000262A53E8136.png",
+    "image": "tmp/informe_build/word_more/062.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/informe1_parcial2/ObandoAlejandro_Actividad3.odt",
+    "member": "Pictures/10000001000005560000022F7CC98A4F.png",
+    "image": "tmp/informe_build/word_more/063.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image1.png",
+    "image": "tmp/informe_build/word_more/064.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image2.png",
+    "image": "tmp/informe_build/word_more/065.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image3.png",
+    "image": "tmp/informe_build/word_more/066.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image4.png",
+    "image": "tmp/informe_build/word_more/067.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image5.png",
+    "image": "tmp/informe_build/word_more/068.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image6.png",
+    "image": "tmp/informe_build/word_more/069.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image7.png",
+    "image": "tmp/informe_build/word_more/070.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image8.png",
+    "image": "tmp/informe_build/word_more/071.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image9.png",
+    "image": "tmp/informe_build/word_more/072.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image10.png",
+    "image": "tmp/informe_build/word_more/073.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image11.png",
+    "image": "tmp/informe_build/word_more/074.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image12.png",
+    "image": "tmp/informe_build/word_more/075.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image13.png",
+    "image": "tmp/informe_build/word_more/076.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image14.png",
+    "image": "tmp/informe_build/word_more/077.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image15.png",
+    "image": "tmp/informe_build/word_more/078.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image16.png",
+    "image": "tmp/informe_build/word_more/079.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image17.png",
+    "image": "tmp/informe_build/word_more/080.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image18.png",
+    "image": "tmp/informe_build/word_more/081.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image19.png",
+    "image": "tmp/informe_build/word_more/082.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image20.png",
+    "image": "tmp/informe_build/word_more/083.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image21.png",
+    "image": "tmp/informe_build/word_more/084.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image22.png",
+    "image": "tmp/informe_build/word_more/085.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image23.png",
+    "image": "tmp/informe_build/word_more/086.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image24.png",
+    "image": "tmp/informe_build/word_more/087.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image25.png",
+    "image": "tmp/informe_build/word_more/088.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image26.png",
+    "image": "tmp/informe_build/word_more/089.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/ObandoAlejandro_Laboratorio4.docx",
+    "member": "word/media/image27.png",
+    "image": "tmp/informe_build/word_more/090.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000053200000252F071CE7F.png",
+    "image": "tmp/informe_build/word_more/091.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000053200000252C0488B38.png",
+    "image": "tmp/informe_build/word_more/092.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/1000000100000548000001E3DE1CDDFA.png",
+    "image": "tmp/informe_build/word_more/093.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/1000000100000337000001361A4E0FFE.png",
+    "image": "tmp/informe_build/word_more/094.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B0A780B990.png",
+    "image": "tmp/informe_build/word_more/095.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B0DDDCB766.png",
+    "image": "tmp/informe_build/word_more/096.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B09F79F499.png",
+    "image": "tmp/informe_build/word_more/097.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B0FFACA8B7.png",
+    "image": "tmp/informe_build/word_more/098.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000053C0000020F89D0BEE6.png",
+    "image": "tmp/informe_build/word_more/099.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B09B563AA0.png",
+    "image": "tmp/informe_build/word_more/100.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/10000001000005330000028FDF36FD33.png",
+    "image": "tmp/informe_build/word_more/101.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B00F7B2049.png",
+    "image": "tmp/informe_build/word_more/102.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/10000001000005330000028F8B76433F.png",
+    "image": "tmp/informe_build/word_more/103.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B0D0027F48.png",
+    "image": "tmp/informe_build/word_more/104.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B0098B9939.png",
+    "image": "tmp/informe_build/word_more/105.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000036200000187007A9723.png",
+    "image": "tmp/informe_build/word_more/106.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/10000001000004F50000012F386EB427.png",
+    "image": "tmp/informe_build/word_more/107.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B094D8D265.png",
+    "image": "tmp/informe_build/word_more/108.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B01A00B0D8.png",
+    "image": "tmp/informe_build/word_more/109.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B0F18664A3.png",
+    "image": "tmp/informe_build/word_more/110.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B01EC20650.png",
+    "image": "tmp/informe_build/word_more/111.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B0F264C6EC.png",
+    "image": "tmp/informe_build/word_more/112.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B096D92C16.png",
+    "image": "tmp/informe_build/word_more/113.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B08F6B37ED.png",
+    "image": "tmp/informe_build/word_more/114.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Laboratorio_2_2/informe_laboratorio_2/capturas.odt",
+    "member": "Pictures/100000010000054E000002B0E691AE45.png",
+    "image": "tmp/informe_build/word_more/115.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image1.png",
+    "image": "tmp/informe_build/word_more/116.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image2.png",
+    "image": "tmp/informe_build/word_more/117.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image3.png",
+    "image": "tmp/informe_build/word_more/118.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image4.png",
+    "image": "tmp/informe_build/word_more/119.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image5.png",
+    "image": "tmp/informe_build/word_more/120.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image6.png",
+    "image": "tmp/informe_build/word_more/121.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image7.png",
+    "image": "tmp/informe_build/word_more/122.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image8.png",
+    "image": "tmp/informe_build/word_more/123.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image9.png",
+    "image": "tmp/informe_build/word_more/124.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image10.png",
+    "image": "tmp/informe_build/word_more/125.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image11.png",
+    "image": "tmp/informe_build/word_more/126.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image12.png",
+    "image": "tmp/informe_build/word_more/127.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image13.png",
+    "image": "tmp/informe_build/word_more/128.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/Parcial2/Examen_xd/entrega/ObandoAlejandro_Examen.docx",
+    "member": "word/media/image14.png",
+    "image": "tmp/informe_build/word_more/129.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/PrimerParcial/Proyecto_PrimerParcialPruebas/Documentacion_Pruebas/Prueba_3_documentado.odt",
+    "member": "Pictures/1000000100000345000000CC263A8D7C.png",
+    "image": "tmp/informe_build/word_more/130.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/PrimerParcial/Proyecto_PrimerParcialPruebas/Documentacion_Pruebas/Prueba_3_documentado.odt",
+    "member": "Pictures/100000010000054E0000022187DBA615.png",
+    "image": "tmp/informe_build/word_more/131.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/PrimerParcial/Proyecto_PrimerParcialPruebas/Documentacion_Pruebas/Prueba_3_documentado.odt",
+    "member": "Pictures/100000010000054E0000023188522942.png",
+    "image": "tmp/informe_build/word_more/132.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/PrimerParcial/Proyecto_PrimerParcialPruebas/Documentacion_Pruebas/Prueba_3_documentado.odt",
+    "member": "Pictures/1000000100000423000002191CD5503D.png",
+    "image": "tmp/informe_build/word_more/133.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/PrimerParcial/Proyecto_PrimerParcialPruebas/Documentacion_Pruebas/Prueba_3_documentado.odt",
+    "member": "Pictures/1000000100000555000001E8F532734F.png",
+    "image": "tmp/informe_build/word_more/134.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/PrimerParcial/Proyecto_PrimerParcialPruebas/Documentacion_Pruebas/Prueba_3_documentado.odt",
+    "member": "Pictures/1000000100000556000001CB2D20616B.png",
+    "image": "tmp/informe_build/word_more/135.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/PrimerParcial/Proyecto_PrimerParcialPruebas/Documentacion_Pruebas/Prueba_3_documentado.odt",
+    "member": "Pictures/1000000100000554000001D371DF6BD9.png",
+    "image": "tmp/informe_build/word_more/136.png"
+  },
+  {
+    "doc": "/home/alejandro/Documentos/Universidad_AlejandroObando/Pruebas_Software/PrimerParcial/Proyecto_PrimerParcialPruebas/Documentacion_Pruebas/Prueba_3_documentado.odt",
+    "member": "Pictures/1000000100000422000001CBFD02290F.png",
+    "image": "tmp/informe_build/word_more/137.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/deber_pruebas2.docx",
+    "member": "word/media/fig1.png",
+    "image": "tmp/informe_build/word_more/138.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Deber2_prueba.docx",
+    "member": "word/media/b26b8c229ae184fae25b247a18c4bde7ddbb5c92.png",
+    "image": "tmp/informe_build/word_more/139.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Deber2_prueba.docx",
+    "member": "word/media/8292296d157b749798a86e04368c118d85734666.png",
+    "image": "tmp/informe_build/word_more/140.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Deber2_prueba.docx",
+    "member": "word/media/b24551fbf7e0e9357762ee5623524fca4b234991.png",
+    "image": "tmp/informe_build/word_more/141.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba.odt",
+    "member": "Pictures/10000001000004A900000265F8B47553.png",
+    "image": "tmp/informe_build/word_more/142.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba.odt",
+    "member": "Pictures/10000001000004A900000265681F9F18.png",
+    "image": "tmp/informe_build/word_more/143.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba.odt",
+    "member": "Pictures/10000001000004A900000265BD7A1594.png",
+    "image": "tmp/informe_build/word_more/144.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba.odt",
+    "member": "Pictures/10000001000004A900000265AC24BEFE.png",
+    "image": "tmp/informe_build/word_more/145.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba.odt",
+    "member": "Pictures/1000000100000545000002DA119704D0.png",
+    "image": "tmp/informe_build/word_more/146.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image1.png",
+    "image": "tmp/informe_build/word_more/147.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image2.png",
+    "image": "tmp/informe_build/word_more/148.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image3.png",
+    "image": "tmp/informe_build/word_more/149.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image4.png",
+    "image": "tmp/informe_build/word_more/150.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image5.png",
+    "image": "tmp/informe_build/word_more/151.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image6.png",
+    "image": "tmp/informe_build/word_more/152.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image7.png",
+    "image": "tmp/informe_build/word_more/153.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image8.png",
+    "image": "tmp/informe_build/word_more/154.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image9.png",
+    "image": "tmp/informe_build/word_more/155.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image10.png",
+    "image": "tmp/informe_build/word_more/156.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image11.png",
+    "image": "tmp/informe_build/word_more/157.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image12.png",
+    "image": "tmp/informe_build/word_more/158.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Pruebas_estaticas_platos_word.docx",
+    "member": "word/media/image13.png",
+    "image": "tmp/informe_build/word_more/159.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat.docx",
+    "member": "word/media/image2.png",
+    "image": "tmp/informe_build/word_more/160.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat.docx",
+    "member": "word/media/image3.png",
+    "image": "tmp/informe_build/word_more/161.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat.docx",
+    "member": "word/media/image1.png",
+    "image": "tmp/informe_build/word_more/162.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/FInal_Prueba_Alejo_Documentado.odt",
+    "member": "Pictures/1000000000000345000000CCB501B0B5.jpg",
+    "image": "tmp/informe_build/word_more/163.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/FInal_Prueba_Alejo_Documentado.odt",
+    "member": "Pictures/100000000000054E00000231F750D5A1.jpg",
+    "image": "tmp/informe_build/word_more/164.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/FInal_Prueba_Alejo_Documentado.odt",
+    "member": "Pictures/100000000000054E000002215FF8C3F7.jpg",
+    "image": "tmp/informe_build/word_more/165.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/FInal_Prueba_Alejo_Documentado.odt",
+    "member": "Pictures/100000000000042300000219B3D9E765.jpg",
+    "image": "tmp/informe_build/word_more/166.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/FInal_Prueba_Alejo_Documentado.odt",
+    "member": "Pictures/1000000000000555000001E87903066F.jpg",
+    "image": "tmp/informe_build/word_more/167.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/FInal_Prueba_Alejo_Documentado.odt",
+    "member": "Pictures/1000000000000554000001D31AEF41CA.jpg",
+    "image": "tmp/informe_build/word_more/168.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/FInal_Prueba_Alejo_Documentado.odt",
+    "member": "Pictures/1000000000000556000001CBD131A120.jpg",
+    "image": "tmp/informe_build/word_more/169.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/FInal_Prueba_Alejo_Documentado.odt",
+    "member": "Pictures/1000000000000422000001CB09AFB135.jpg",
+    "image": "tmp/informe_build/word_more/170.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.docx",
+    "member": "word/media/image4.png",
+    "image": "tmp/informe_build/word_more/171.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.docx",
+    "member": "word/media/image5.png",
+    "image": "tmp/informe_build/word_more/172.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.docx",
+    "member": "word/media/image6.png",
+    "image": "tmp/informe_build/word_more/173.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.docx",
+    "member": "word/media/image7.png",
+    "image": "tmp/informe_build/word_more/174.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.docx",
+    "member": "word/media/image8.png",
+    "image": "tmp/informe_build/word_more/175.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.docx",
+    "member": "word/media/image9.png",
+    "image": "tmp/informe_build/word_more/176.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.docx",
+    "member": "word/media/image10.png",
+    "image": "tmp/informe_build/word_more/177.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.docx",
+    "member": "word/media/image11.png",
+    "image": "tmp/informe_build/word_more/178.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/Informe_Ingenieria_de_Pruebas_ESPE.docx",
+    "member": "word/media/1b3dbf54738a7464626f7f68c3d7daa078d8bdf4.png",
+    "image": "tmp/informe_build/word_more/179.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/InformeTecnico_formato_DEF_chat_con_capturas.odt",
+    "member": "Pictures/10000000000002020000026163C75174.png",
+    "image": "tmp/informe_build/word_more/180.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba2.odt",
+    "member": "Pictures/1000000100000545000002D28D150A6F.png",
+    "image": "tmp/informe_build/word_more/181.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba2.odt",
+    "member": "Pictures/1000000100000545000002D26C8B5FD6.png",
+    "image": "tmp/informe_build/word_more/182.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba2.odt",
+    "member": "Pictures/1000000100000545000002D2DD97FFBD.png",
+    "image": "tmp/informe_build/word_more/183.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba2.odt",
+    "member": "Pictures/1000000100000545000002D2C6FBB8F7.png",
+    "image": "tmp/informe_build/word_more/184.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/PruebaGraficaValidacionPrueba2.odt",
+    "member": "Pictures/1000000100000545000002D24D4C5786.png",
+    "image": "tmp/informe_build/word_more/185.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Documentos/pruebaa.docx",
+    "member": "word/media/083793c73fb3f45e8f0068bbab27bf9789095767.png",
+    "image": "tmp/informe_build/word_more/186.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/Prueba_Pruebas.odt",
+    "member": "Pictures/100000010000052F0000026DF5CF7E00.png",
+    "image": "tmp/informe_build/word_more/187.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/Prueba_Pruebas.odt",
+    "member": "Pictures/100000010000052F0000026DF09922B9.png",
+    "image": "tmp/informe_build/word_more/188.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/Prueba_Pruebas.odt",
+    "member": "Pictures/100000010000052F0000026D6389EA92.png",
+    "image": "tmp/informe_build/word_more/189.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/Prueba_Pruebas.odt",
+    "member": "Pictures/1000000100000556000002BAA4D93C1A.png",
+    "image": "tmp/informe_build/word_more/190.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/Prueba_Pruebas.odt",
+    "member": "Pictures/100000010000052F0000026DE4347335.png",
+    "image": "tmp/informe_build/word_more/191.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/Prueba_Pruebas.odt",
+    "member": "Pictures/100000010000052F0000026D4ABC1997.png",
+    "image": "tmp/informe_build/word_more/192.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/ObandoAlejandro_Evidencias.odt",
+    "member": "Pictures/1000000100000556000002BAFA7154BB.png",
+    "image": "tmp/informe_build/word_more/193.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/ObandoAlejandro_Evidencias.odt",
+    "member": "Pictures/1000000100000556000002BAC4E8B5DC.png",
+    "image": "tmp/informe_build/word_more/194.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/ObandoAlejandro_Evidencias.odt",
+    "member": "Pictures/1000000100000556000002BAEBE3A487.png",
+    "image": "tmp/informe_build/word_more/195.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/ObandoAlejandro_Evidencias.odt",
+    "member": "Pictures/10000001000005430000028DA4A37F59.png",
+    "image": "tmp/informe_build/word_more/196.png"
+  },
+  {
+    "doc": "/home/alejandro/Descargas/Prueba_Conjunta_Pruebas/ObandoAlejandro_Evidencias.odt",
+    "member": "Pictures/10000001000005430000028DE65A30AF.png",
+    "image": "tmp/informe_build/word_more/197.png"
+  }
+]

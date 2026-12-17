@@ -103,6 +103,22 @@ npm.cmd run dev   # Servidor con recarga automática
 npm.cmd test      # Pruebas unitarias y de renderizado de vistas
 ```
 
+## Pruebas y cobertura
+
+Desde la raíz del proyecto o desde `backend`, ejecuta:
+
+```bash
+npm test
+npm run test:coverage
+```
+
+Desde `backend` también puedes ejecutar `npx jest --coverage`.
+`backend/jest.config.js` carga automáticamente `backend/test.config.js`, la misma
+configuración que usan los scripts de npm: incluye los archivos `*.test.js` y
+`*.jest.js`, prepara el entorno de pruebas y mide todos los archivos `src/**/*.js`.
+El umbral global configurado es del 100 % para sentencias, ramas, funciones y líneas.
+El informe HTML queda en `backend/coverage/index.html`.
+
 ## Documentación adicional
 
 - [`INFORME.md`](INFORME.md): detalle del port, equivalencias con C#, cambios y verificaciones.

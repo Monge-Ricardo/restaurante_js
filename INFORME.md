@@ -271,7 +271,7 @@ Al arrancar, el sistema:
 
 1. **Almacén de sesiones:** se usa el `MemoryStore` de `express-session`. Es adecuado para desarrollo o una sola instancia, pero en producción conviene usar `connect-mongo` u otro almacén persistente.
 2. **Pruebas contra MongoDB real:** el entorno de desarrollo no tenía una instancia de MongoDB disponible, por lo que la verificación se hizo con pruebas unitarias, renderizado de vistas y arranque del servidor sin base de datos. La conexión real debe validarse configurando `.env`.
-3. **Sin pruebas E2E de navegador:** no se agregó Playwright/Selenium. La lógica de los scripts del navegador se revisó y se ejecutó `node --check`, pero no se automatizó un flujo completo de clic.
+3. **Pruebas E2E incorporadas después del port:** esta versión inicial del informe se redactó antes de agregar Playwright. Actualmente el repositorio contiene `playwright.config.js`, `tests/frontend.spec.js` y `PRUEBAS_E2E.md`, con escenarios configurados para Chromium y Firefox. Los resultados y el alcance revisados se documentan en `INFORME_PRUEBAS.md`.
 4. **`Facturacion/Reporte`:** el proyecto original declaraba la acción, pero no incluía una vista `Reporte.cshtml`. En el port se reutiliza la vista del historial de facturas.
 5. **Nombres de archivo:** el proyecto original conservaba el nombre original del archivo subido. El port lo sanea para evitar rutas y caracteres problemáticos.
 6. **Validación de RUC:** se mantiene la misma regla del proyecto original para persona natural: se valida la cédula de los primeros 10 dígitos y se acepta cualquier código de establecimiento distinto de `000`.
@@ -288,6 +288,8 @@ npm.cmd test
 39 aprobadas
 0 fallidas
 ```
+
+Este resultado corresponde a la verificación registrada al finalizar el port y no al conteo más reciente de Jest. Para las evidencias actuales de cobertura, suites y pruebas, consultar `INFORME_PRUEBAS.md`.
 
 Cobertura de las pruebas:
 
