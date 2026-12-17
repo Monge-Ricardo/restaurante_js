@@ -19,3 +19,7 @@ npm-debug.log*
 Thumbs.db
 
 .scannerwork/
+
+# JMeter stress test logs
+!jmeter/resultados/*.log
+!jmeter/atlas/*.log

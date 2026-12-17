@@ -1,0 +1,26 @@
+[
+  {
+    "caso": "Sin filtro",
+    "estado": 200,
+    "cantidad": 1,
+    "sin_sesion": true
+  },
+  {
+    "caso": "Cédula inexistente",
+    "estado": 200,
+    "cantidad": 0,
+    "sin_sesion": true
+  },
+  {
+    "caso": "Operador $ne",
+    "estado": 200,
+    "cantidad": 0,
+    "sin_sesion": true
+  },
+  {
+    "caso": "Operador $in",
+    "estado": 200,
+    "cantidad": 0,
+    "sin_sesion": true
+  }
+]

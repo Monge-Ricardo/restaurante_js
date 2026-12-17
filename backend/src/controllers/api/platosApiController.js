@@ -42,6 +42,13 @@ async function listarPlatos(req, res, next) {
     const { categoria } = req.query;
     const filtro = {};
 
+    if (categoria !== undefined && typeof categoria !== 'string') {
+      return res.status(400).json({
+        success: false,
+        message: 'La categoría debe ser una cadena de texto.'
+      });
+    }
+
     // Filtrar por categoría si se envía como query param
     if (categoria) {
       filtro['categoria._id'] = categoria;

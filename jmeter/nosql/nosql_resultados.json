@@ -1,0 +1,149 @@
+[
+  {
+    "caso": "Control categoría CAT001",
+    "peticion": "http://127.0.0.1:3190/api/v1/platos?categoria=CAT001",
+    "estado": 200,
+    "cantidad": 1,
+    "ids": [
+      "TEST001"
+    ],
+    "respuesta": {
+      "success": true,
+      "data": [
+        {
+          "id_plato": "TEST001",
+          "categoria": {
+            "id_categoria": "CAT001",
+            "nombre": "A"
+          },
+          "nombre": "Prueba A",
+          "descripcion": "",
+          "imagen": null,
+          "precio": 5
+        }
+      ]
+    }
+  },
+  {
+    "caso": "Control categoría inexistente",
+    "peticion": "http://127.0.0.1:3190/api/v1/platos?categoria=INEXISTENTE",
+    "estado": 200,
+    "cantidad": 0,
+    "ids": [],
+    "respuesta": {
+      "success": true,
+      "data": []
+    }
+  },
+  {
+    "caso": "Operador $ne",
+    "peticion": "http://127.0.0.1:3190/api/v1/platos?categoria[$ne]=INEXISTENTE",
+    "estado": 200,
+    "cantidad": 2,
+    "ids": [
+      "TEST001",
+      "TEST002"
+    ],
+    "respuesta": {
+      "success": true,
+      "data": [
+        {
+          "id_plato": "TEST001",
+          "categoria": {
+            "id_categoria": "CAT001",
+            "nombre": "A"
+          },
+          "nombre": "Prueba A",
+          "descripcion": "",
+          "imagen": null,
+          "precio": 5
+        },
+        {
+          "id_plato": "TEST002",
+          "categoria": {
+            "id_categoria": "CAT002",
+            "nombre": "B"
+          },
+          "nombre": "Prueba B",
+          "descripcion": "",
+          "imagen": null,
+          "precio": 6
+        }
+      ]
+    }
+  },
+  {
+    "caso": "Operador $in",
+    "peticion": "http://127.0.0.1:3190/api/v1/platos?categoria[$in][]=CAT001&categoria[$in][]=CAT002",
+    "estado": 200,
+    "cantidad": 2,
+    "ids": [
+      "TEST001",
+      "TEST002"
+    ],
+    "respuesta": {
+      "success": true,
+      "data": [
+        {
+          "id_plato": "TEST001",
+          "categoria": {
+            "id_categoria": "CAT001",
+            "nombre": "A"
+          },
+          "nombre": "Prueba A",
+          "descripcion": "",
+          "imagen": null,
+          "precio": 5
+        },
+        {
+          "id_plato": "TEST002",
+          "categoria": {
+            "id_categoria": "CAT002",
+            "nombre": "B"
+          },
+          "nombre": "Prueba B",
+          "descripcion": "",
+          "imagen": null,
+          "precio": 6
+        }
+      ]
+    }
+  },
+  {
+    "caso": "Operador $gt",
+    "peticion": "http://127.0.0.1:3190/api/v1/platos?categoria[$gt]=CAT000",
+    "estado": 200,
+    "cantidad": 2,
+    "ids": [
+      "TEST001",
+      "TEST002"
+    ],
+    "respuesta": {
+      "success": true,
+      "data": [
+        {
+          "id_plato": "TEST001",
+          "categoria": {
+            "id_categoria": "CAT001",
+            "nombre": "A"
+          },
+          "nombre": "Prueba A",
+          "descripcion": "",
+          "imagen": null,
+          "precio": 5
+        },
+        {
+          "id_plato": "TEST002",
+          "categoria": {
+            "id_categoria": "CAT002",
+            "nombre": "B"
+          },
+          "nombre": "Prueba B",
+          "descripcion": "",
+          "imagen": null,
+          "precio": 6
+        }
+      ]
+    }
+  }
+]

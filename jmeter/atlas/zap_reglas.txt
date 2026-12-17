@@ -1,0 +1,13 @@
+2026-12-16 21:49:29,434 [main ] INFO  CommandLine - Job activeScan set rule 40012 strength to LOW
+2026-12-16 21:49:29,434 [main ] INFO  CommandLine - Job activeScan set rule 40012 threshold to MEDIUM
+2026-12-16 21:49:29,435 [main ] INFO  CommandLine - Job activeScan set rule 40018 strength to LOW
+2026-12-16 21:49:29,435 [main ] INFO  CommandLine - Job activeScan set rule 40018 threshold to MEDIUM
+2026-12-16 21:49:29,441 [main ] INFO  Scanner - scanner with ID 0 started
+2026-12-16 21:49:29,455 [ZAP-Scanner-0] INFO  HostProcess - Scanning 1 node(s) from http://127.0.0.1:3187
+2026-12-16 21:49:29,456 [ZAP-Scanner-0] INFO  HostProcess - start host http://127.0.0.1:3187 | CrossSiteScriptingScanRule strength LOW threshold MEDIUM
+2026-12-16 21:49:30,708 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://127.0.0.1:3187 | CrossSiteScriptingScanRule in 1.252s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-16 21:49:30,708 [ZAP-Scanner-0] INFO  HostProcess - start host http://127.0.0.1:3187 | SqlInjectionScanRule strength LOW threshold MEDIUM
+2026-12-16 21:49:32,453 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://127.0.0.1:3187 | SqlInjectionScanRule in 1.745s with 7 message(s) sent and 0 alert(s) raised.
+2026-12-16 21:49:32,453 [ZAP-Scanner-0] INFO  HostProcess - completed host http://127.0.0.1:3187 in 3.002s with 0 alert(s) raised.
+2026-12-16 21:49:32,453 [Thread-3] INFO  Scanner - scanner with ID 0 completed in 3.012s
+2026-12-16 21:49:32,949 [main ] INFO  CommandLine - Job activeScan finished, time taken: 00:00:03

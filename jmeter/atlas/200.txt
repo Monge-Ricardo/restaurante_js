@@ -1,0 +1,19 @@
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.thoughtworks.xstream.converters.reflection.SunUnsafeReflectionProvider (file:/C:/Alfonsooo/ESPE/PRUEBAS/2P/Actividad%20en%20Clase%20JMeter/apache-jmeter-5.6.3/lib/xstream-1.4.20.jar)
+WARNING: Please consider reporting this to the maintainers of class com.thoughtworks.xstream.converters.reflection.SunUnsafeReflectionProvider
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using menu_atlas.jmx
+Starting standalone test @ 2026 Dec 16 21:47:01 GMT-05:00 (1797475621513)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +      1 in 00:00:01 =    0.8/s Avg:   148 Min:   148 Max:   148 Err:     0 (0.00%) Active: 51 Started: 51 Finished: 0
+summary +   3893 in 00:00:27 =  143.4/s Avg:  1166 Min:   132 Max:  3914 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+summary =   3894 in 00:00:28 =  136.9/s Avg:  1165 Min:   132 Max:  3914 Err:     0 (0.00%)
+summary +    499 in 00:00:03 =  164.7/s Avg:  1283 Min:   880 Max:  1907 Err:     0 (0.00%) Active: 0 Started: 200 Finished: 200
+summary =   4393 in 00:00:31 =  139.6/s Avg:  1179 Min:   132 Max:  3914 Err:     0 (0.00%)
+Tidying up ...    @ 2026 Dec 16 21:47:33 GMT-05:00 (1797475653277)
+... end of run

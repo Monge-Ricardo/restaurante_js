@@ -1,0 +1,637 @@
+2026-12-16 19:48:09,400 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-16 19:48:09,420 INFO o.a.j.JMeter: Loading user properties from: C:\Alfonsooo\ESPE\PRUEBAS\2P\Actividad en Clase JMeter\apache-jmeter-5.6.3\bin\user.properties
+2026-12-16 19:48:09,421 INFO o.a.j.JMeter: Loading system properties from: C:\Alfonsooo\ESPE\PRUEBAS\2P\Actividad en Clase JMeter\apache-jmeter-5.6.3\bin\system.properties
+2026-12-16 19:48:09,421 INFO o.a.j.JMeter: Setting JMeter property: u=200
+2026-12-16 19:48:09,421 INFO o.a.j.JMeter: Setting JMeter property: r=5
+2026-12-16 19:48:09,421 INFO o.a.j.JMeter: Setting JMeter property: t=30
+2026-12-16 19:48:09,421 INFO o.a.j.JMeter: Setting JMeter property: n=-1
+2026-12-16 19:48:09,421 INFO o.a.j.JMeter: Setting JMeter property: summariser=.interval=5
+2026-12-16 19:48:09,424 INFO o.a.j.JMeter: Setting JMeter property: jmeter=.reportgenerator.overall_granularity=1000
+2026-12-16 19:48:09,431 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-16 19:48:09,431 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-16 19:48:09,431 INFO o.a.j.JMeter: java.version=25.0.4.1
+2026-12-16 19:48:09,431 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-16 19:48:09,431 INFO o.a.j.JMeter: os.name=Windows 11
+2026-12-16 19:48:09,431 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-16 19:48:09,432 INFO o.a.j.JMeter: os.version=10.0
+2026-12-16 19:48:09,432 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-16 19:48:09,432 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-16 19:48:09,432 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-16 19:48:09,432 INFO o.a.j.JMeter: Available Processors =12
+2026-12-16 19:48:09,448 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-16 19:48:09,449 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-16 19:48:09,449 INFO o.a.j.JMeter: JMeterHome=C:\Alfonsooo\ESPE\PRUEBAS\2P\Actividad en Clase JMeter\apache-jmeter-5.6.3
+2026-12-16 19:48:09,449 INFO o.a.j.JMeter: user.dir  =C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales
+2026-12-16 19:48:09,450 INFO o.a.j.JMeter: PWD       =C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales
+2026-12-16 19:48:09,458 INFO o.a.j.JMeter: IP: 192.168.100.196 Name: Zephy2 FullName: Zephy2
+2026-12-16 19:48:09,472 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales\html-200'
+2026-12-16 19:48:09,475 INFO o.a.j.s.FileServer: Default base='C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales'
+2026-12-16 19:48:09,476 INFO o.a.j.s.FileServer: Set new base='C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales'
+2026-12-16 19:48:09,802 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-16 19:48:09,825 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-16 19:48:09,828 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-16 19:48:09,833 INFO o.a.j.s.SaveService: Loading file: menu.jmx
+2026-12-16 19:48:09,894 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 19:48:09,894 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 19:48:09,894 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 19:48:09,894 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 19:48:09,894 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-16 19:48:09,894 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-16 19:48:09,941 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-16 19:48:09,957 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-16 19:48:09,957 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: 200.jtl
+2026-12-16 19:48:09,958 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Alfonsooo\ESPE\PRUEBAS\2P\Actividad en Clase JMeter\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-12-16 19:48:09,959 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-16 19:48:09,964 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-16 19:48:09,967 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-16 19:48:09,967 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-16 19:48:09,968 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-16 19:48:09,968 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-16 19:48:09,968 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-16 19:48:09,968 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-16 19:48:09,968 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-16 19:48:09,969 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-16 19:48:09,975 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,975 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,975 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,976 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,976 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,976 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,976 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,976 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,977 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,977 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 19:48:09,978 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-16 19:48:09,978 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-16 19:48:09,979 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-16 19:48:09,979 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-16 19:48:09,979 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-16 19:48:09,979 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-16 19:48:09,998 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-16 19:48:09,999 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-16 19:48:10,000 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-16 19:48:10,006 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-16 19:48:10,006 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-16 19:48:10,292 INFO o.a.j.JMeter: Running test (1797468490292)
+2026-12-16 19:48:10,310 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Menu
+2026-12-16 19:48:10,311 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group Menu.
+2026-12-16 19:48:10,311 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-16 19:48:10,311 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=200 ramp-up=5 delayedStart=false
+2026-12-16 19:48:10,318 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-1
+2026-12-16 19:48:10,340 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-2
+2026-12-16 19:48:10,366 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-3
+2026-12-16 19:48:10,389 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-4
+2026-12-16 19:48:10,402 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-16 19:48:10,403 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-16 19:48:10,414 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-5
+2026-12-16 19:48:10,438 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-6
+2026-12-16 19:48:10,438 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Zephy2
+2026-12-16 19:48:10,445 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-16 19:48:10,447 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-16 19:48:10,447 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-16 19:48:10,447 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-16 19:48:10,447 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-16 19:48:10,463 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-7
+2026-12-16 19:48:10,489 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-8
+2026-12-16 19:48:10,514 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-9
+2026-12-16 19:48:10,540 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-10
+2026-12-16 19:48:10,563 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-11
+2026-12-16 19:48:10,590 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-12
+2026-12-16 19:48:10,613 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-13
+2026-12-16 19:48:10,639 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-14
+2026-12-16 19:48:10,663 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-15
+2026-12-16 19:48:10,688 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-16
+2026-12-16 19:48:10,713 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-17
+2026-12-16 19:48:10,739 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-18
+2026-12-16 19:48:10,763 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-19
+2026-12-16 19:48:10,789 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-20
+2026-12-16 19:48:10,813 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-21
+2026-12-16 19:48:10,838 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-22
+2026-12-16 19:48:10,863 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-23
+2026-12-16 19:48:10,888 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-24
+2026-12-16 19:48:10,914 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-25
+2026-12-16 19:48:10,939 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-26
+2026-12-16 19:48:10,965 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-27
+2026-12-16 19:48:10,988 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-28
+2026-12-16 19:48:11,014 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-29
+2026-12-16 19:48:11,040 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-30
+2026-12-16 19:48:11,063 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-31
+2026-12-16 19:48:11,097 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-32
+2026-12-16 19:48:11,114 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-33
+2026-12-16 19:48:11,137 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-34
+2026-12-16 19:48:11,164 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-35
+2026-12-16 19:48:11,187 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-36
+2026-12-16 19:48:11,213 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-37
+2026-12-16 19:48:11,239 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-38
+2026-12-16 19:48:11,266 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-39
+2026-12-16 19:48:11,291 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-40
+2026-12-16 19:48:11,313 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-41
+2026-12-16 19:48:11,339 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-42
+2026-12-16 19:48:11,364 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-43
+2026-12-16 19:48:11,391 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-44
+2026-12-16 19:48:11,416 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-45
+2026-12-16 19:48:11,441 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-46
+2026-12-16 19:48:11,491 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-48
+2026-12-16 19:48:11,491 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-47
+2026-12-16 19:48:11,513 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-49
+2026-12-16 19:48:11,551 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-50
+2026-12-16 19:48:11,570 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-51
+2026-12-16 19:48:11,610 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-52
+2026-12-16 19:48:11,626 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-53
+2026-12-16 19:48:11,643 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-54
+2026-12-16 19:48:11,662 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-55
+2026-12-16 19:48:11,696 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-56
+2026-12-16 19:48:11,715 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-57
+2026-12-16 19:48:11,746 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-58
+2026-12-16 19:48:11,764 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-59
+2026-12-16 19:48:11,788 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-60
+2026-12-16 19:48:11,813 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-61
+2026-12-16 19:48:11,839 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-62
+2026-12-16 19:48:11,872 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-63
+2026-12-16 19:48:11,889 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-64
+2026-12-16 19:48:11,912 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-65
+2026-12-16 19:48:11,940 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-66
+2026-12-16 19:48:11,965 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-67
+2026-12-16 19:48:11,988 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-68
+2026-12-16 19:48:12,014 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-69
+2026-12-16 19:48:12,038 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-70
+2026-12-16 19:48:12,067 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-71
+2026-12-16 19:48:12,088 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-72
+2026-12-16 19:48:12,112 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-73
+2026-12-16 19:48:12,142 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-74
+2026-12-16 19:48:12,181 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-75
+2026-12-16 19:48:12,188 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-76
+2026-12-16 19:48:12,214 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-77
+2026-12-16 19:48:12,238 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-78
+2026-12-16 19:48:12,279 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-79
+2026-12-16 19:48:12,287 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-80
+2026-12-16 19:48:12,312 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-81
+2026-12-16 19:48:12,337 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-82
+2026-12-16 19:48:12,365 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-83
+2026-12-16 19:48:12,405 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-84
+2026-12-16 19:48:12,413 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-85
+2026-12-16 19:48:12,437 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-86
+2026-12-16 19:48:12,464 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-87
+2026-12-16 19:48:12,487 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-88
+2026-12-16 19:48:12,518 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-89
+2026-12-16 19:48:12,538 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-90
+2026-12-16 19:48:12,562 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-91
+2026-12-16 19:48:12,586 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-92
+2026-12-16 19:48:12,613 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-93
+2026-12-16 19:48:12,637 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-94
+2026-12-16 19:48:12,667 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-95
+2026-12-16 19:48:12,690 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-96
+2026-12-16 19:48:12,715 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-97
+2026-12-16 19:48:12,737 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-98
+2026-12-16 19:48:12,764 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-99
+2026-12-16 19:48:12,788 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-100
+2026-12-16 19:48:12,813 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-101
+2026-12-16 19:48:12,836 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-102
+2026-12-16 19:48:12,862 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-103
+2026-12-16 19:48:12,890 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-104
+2026-12-16 19:48:12,914 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-105
+2026-12-16 19:48:12,939 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-106
+2026-12-16 19:48:12,962 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-107
+2026-12-16 19:48:12,988 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-108
+2026-12-16 19:48:13,014 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-109
+2026-12-16 19:48:13,039 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-110
+2026-12-16 19:48:13,064 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-111
+2026-12-16 19:48:13,089 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-112
+2026-12-16 19:48:13,112 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-113
+2026-12-16 19:48:13,137 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-114
+2026-12-16 19:48:13,161 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-115
+2026-12-16 19:48:13,188 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-116
+2026-12-16 19:48:13,213 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-117
+2026-12-16 19:48:13,239 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-118
+2026-12-16 19:48:13,262 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-119
+2026-12-16 19:48:13,287 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-120
+2026-12-16 19:48:13,312 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-121
+2026-12-16 19:48:13,339 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-122
+2026-12-16 19:48:13,364 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-123
+2026-12-16 19:48:13,387 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-124
+2026-12-16 19:48:13,413 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-125
+2026-12-16 19:48:13,439 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-126
+2026-12-16 19:48:13,464 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-127
+2026-12-16 19:48:13,487 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-128
+2026-12-16 19:48:13,513 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-129
+2026-12-16 19:48:13,538 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-130
+2026-12-16 19:48:13,563 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-131
+2026-12-16 19:48:13,587 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-132
+2026-12-16 19:48:13,613 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-133
+2026-12-16 19:48:13,638 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-134
+2026-12-16 19:48:13,662 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-135
+2026-12-16 19:48:13,688 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-136
+2026-12-16 19:48:13,713 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-137
+2026-12-16 19:48:13,736 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-138
+2026-12-16 19:48:13,763 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-139
+2026-12-16 19:48:13,788 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-140
+2026-12-16 19:48:13,811 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-141
+2026-12-16 19:48:13,836 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-142
+2026-12-16 19:48:13,862 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-143
+2026-12-16 19:48:13,888 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-144
+2026-12-16 19:48:13,913 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-145
+2026-12-16 19:48:13,939 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-146
+2026-12-16 19:48:13,962 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-147
+2026-12-16 19:48:13,986 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-148
+2026-12-16 19:48:14,012 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-149
+2026-12-16 19:48:14,038 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-150
+2026-12-16 19:48:14,062 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-151
+2026-12-16 19:48:14,087 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-152
+2026-12-16 19:48:14,112 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-153
+2026-12-16 19:48:14,137 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-154
+2026-12-16 19:48:14,162 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-155
+2026-12-16 19:48:14,188 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-156
+2026-12-16 19:48:14,213 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-157
+2026-12-16 19:48:14,236 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-158
+2026-12-16 19:48:14,262 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-159
+2026-12-16 19:48:14,287 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-160
+2026-12-16 19:48:14,311 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-161
+2026-12-16 19:48:14,337 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-162
+2026-12-16 19:48:14,362 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-163
+2026-12-16 19:48:14,386 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-164
+2026-12-16 19:48:14,412 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-165
+2026-12-16 19:48:14,437 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-166
+2026-12-16 19:48:14,461 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-167
+2026-12-16 19:48:14,486 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-168
+2026-12-16 19:48:14,512 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-169
+2026-12-16 19:48:14,537 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-170
+2026-12-16 19:48:14,561 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-171
+2026-12-16 19:48:14,587 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-172
+2026-12-16 19:48:14,612 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-173
+2026-12-16 19:48:14,636 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-174
+2026-12-16 19:48:14,662 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-175
+2026-12-16 19:48:14,687 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-176
+2026-12-16 19:48:14,712 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-177
+2026-12-16 19:48:14,737 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-178
+2026-12-16 19:48:14,762 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-179
+2026-12-16 19:48:14,788 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-180
+2026-12-16 19:48:14,812 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-181
+2026-12-16 19:48:14,836 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-182
+2026-12-16 19:48:14,861 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-183
+2026-12-16 19:48:14,887 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-184
+2026-12-16 19:48:14,911 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-185
+2026-12-16 19:48:14,936 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-186
+2026-12-16 19:48:14,963 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-187
+2026-12-16 19:48:14,988 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-188
+2026-12-16 19:48:15,011 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-189
+2026-12-16 19:48:15,038 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-190
+2026-12-16 19:48:15,062 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-191
+2026-12-16 19:48:15,086 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-192
+2026-12-16 19:48:15,113 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-193
+2026-12-16 19:48:15,138 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-194
+2026-12-16 19:48:15,161 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-195
+2026-12-16 19:48:15,187 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-196
+2026-12-16 19:48:15,212 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-197
+2026-12-16 19:48:15,238 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-198
+2026-12-16 19:48:15,262 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-199
+2026-12-16 19:48:15,287 INFO o.a.j.t.JMeterThread: Thread started: Menu 1-200
+2026-12-16 19:48:30,005 INFO o.a.j.r.Summariser: summary +  19174 in 00:00:20 =  972.8/s Avg:    74 Min:     3 Max:   472 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-16 19:48:40,232 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-15
+2026-12-16 19:48:40,237 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-10
+2026-12-16 19:48:40,243 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-35
+2026-12-16 19:48:40,243 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-21
+2026-12-16 19:48:40,246 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-19
+2026-12-16 19:48:40,249 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-42
+2026-12-16 19:48:40,251 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-61
+2026-12-16 19:48:40,258 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-72
+2026-12-16 19:48:40,258 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-46
+2026-12-16 19:48:40,259 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-71
+2026-12-16 19:48:40,260 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-74
+2026-12-16 19:48:40,261 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-24
+2026-12-16 19:48:40,263 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-76
+2026-12-16 19:48:40,263 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-68
+2026-12-16 19:48:40,265 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-93
+2026-12-16 19:48:40,265 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-73
+2026-12-16 19:48:40,268 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-67
+2026-12-16 19:48:40,268 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-96
+2026-12-16 19:48:40,268 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-6
+2026-12-16 19:48:40,269 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-36
+2026-12-16 19:48:40,270 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-84
+2026-12-16 19:48:40,273 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-9
+2026-12-16 19:48:40,275 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-43
+2026-12-16 19:48:40,278 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-110
+2026-12-16 19:48:40,279 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-13
+2026-12-16 19:48:40,284 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-83
+2026-12-16 19:48:40,285 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-127
+2026-12-16 19:48:40,286 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-98
+2026-12-16 19:48:40,287 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-106
+2026-12-16 19:48:40,288 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-92
+2026-12-16 19:48:40,288 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-139
+2026-12-16 19:48:40,289 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-31
+2026-12-16 19:48:40,290 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-111
+2026-12-16 19:48:40,294 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-140
+2026-12-16 19:48:40,294 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-160
+2026-12-16 19:48:40,294 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-17
+2026-12-16 19:48:40,296 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-88
+2026-12-16 19:48:40,297 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-26
+2026-12-16 19:48:40,298 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-45
+2026-12-16 19:48:40,300 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-112
+2026-12-16 19:48:40,300 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-77
+2026-12-16 19:48:40,302 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-87
+2026-12-16 19:48:40,302 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-2
+2026-12-16 19:48:40,304 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-155
+2026-12-16 19:48:40,305 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-99
+2026-12-16 19:48:40,306 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-116
+2026-12-16 19:48:40,307 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-142
+2026-12-16 19:48:40,307 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-134
+2026-12-16 19:48:40,308 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-121
+2026-12-16 19:48:40,310 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-60
+2026-12-16 19:48:40,310 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-94
+2026-12-16 19:48:40,312 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-186
+2026-12-16 19:48:40,314 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-1
+2026-12-16 19:48:40,314 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-1
+2026-12-16 19:48:40,314 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-90
+2026-12-16 19:48:40,316 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-34
+2026-12-16 19:48:40,317 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-54
+2026-12-16 19:48:40,318 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-147
+2026-12-16 19:48:40,319 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-25
+2026-12-16 19:48:40,320 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-4
+2026-12-16 19:48:40,320 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-4
+2026-12-16 19:48:40,322 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-181
+2026-12-16 19:48:40,322 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-63
+2026-12-16 19:48:40,323 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-27
+2026-12-16 19:48:40,324 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-32
+2026-12-16 19:48:40,325 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-156
+2026-12-16 19:48:40,327 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-150
+2026-12-16 19:48:40,328 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-53
+2026-12-16 19:48:40,329 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-81
+2026-12-16 19:48:40,329 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-44
+2026-12-16 19:48:40,329 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-199
+2026-12-16 19:48:40,330 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-5
+2026-12-16 19:48:40,330 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-5
+2026-12-16 19:48:40,330 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-55
+2026-12-16 19:48:40,331 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-194
+2026-12-16 19:48:40,332 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-143
+2026-12-16 19:48:40,332 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-41
+2026-12-16 19:48:40,333 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-183
+2026-12-16 19:48:40,334 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-198
+2026-12-16 19:48:40,335 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-120
+2026-12-16 19:48:40,337 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-58
+2026-12-16 19:48:40,337 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-56
+2026-12-16 19:48:40,337 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-48
+2026-12-16 19:48:40,338 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-40
+2026-12-16 19:48:40,338 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-40
+2026-12-16 19:48:40,340 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-16
+2026-12-16 19:48:40,340 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-16
+2026-12-16 19:48:40,340 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-141
+2026-12-16 19:48:40,341 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-33
+2026-12-16 19:48:40,341 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-33
+2026-12-16 19:48:40,341 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-14
+2026-12-16 19:48:40,342 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-14
+2026-12-16 19:48:40,343 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-80
+2026-12-16 19:48:40,344 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-30
+2026-12-16 19:48:40,344 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-30
+2026-12-16 19:48:40,349 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-165
+2026-12-16 19:48:40,349 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-29
+2026-12-16 19:48:40,349 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-29
+2026-12-16 19:48:40,349 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-28
+2026-12-16 19:48:40,349 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-28
+2026-12-16 19:48:40,350 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-95
+2026-12-16 19:48:40,350 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-117
+2026-12-16 19:48:40,352 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-23
+2026-12-16 19:48:40,353 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-23
+2026-12-16 19:48:40,354 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-82
+2026-12-16 19:48:40,355 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-12
+2026-12-16 19:48:40,355 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-12
+2026-12-16 19:48:40,355 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-195
+2026-12-16 19:48:40,363 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-187
+2026-12-16 19:48:40,364 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-174
+2026-12-16 19:48:40,365 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-182
+2026-12-16 19:48:40,366 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-101
+2026-12-16 19:48:40,366 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-101
+2026-12-16 19:48:40,366 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-168
+2026-12-16 19:48:40,367 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-146
+2026-12-16 19:48:40,368 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-7
+2026-12-16 19:48:40,368 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-7
+2026-12-16 19:48:40,368 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-162
+2026-12-16 19:48:40,368 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-189
+2026-12-16 19:48:40,370 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-39
+2026-12-16 19:48:40,370 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-39
+2026-12-16 19:48:40,370 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-102
+2026-12-16 19:48:40,370 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-102
+2026-12-16 19:48:40,372 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-113
+2026-12-16 19:48:40,372 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-113
+2026-12-16 19:48:40,372 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-8
+2026-12-16 19:48:40,372 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-8
+2026-12-16 19:48:40,373 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-107
+2026-12-16 19:48:40,373 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-107
+2026-12-16 19:48:40,373 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-136
+2026-12-16 19:48:40,375 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-62
+2026-12-16 19:48:40,375 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-62
+2026-12-16 19:48:40,377 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-22
+2026-12-16 19:48:40,377 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-22
+2026-12-16 19:48:40,377 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-100
+2026-12-16 19:48:40,377 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-100
+2026-12-16 19:48:40,379 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-157
+2026-12-16 19:48:40,379 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-18
+2026-12-16 19:48:40,379 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-18
+2026-12-16 19:48:40,379 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-175
+2026-12-16 19:48:40,380 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-70
+2026-12-16 19:48:40,380 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-70
+2026-12-16 19:48:40,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-79
+2026-12-16 19:48:40,383 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-79
+2026-12-16 19:48:40,383 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-200
+2026-12-16 19:48:40,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-119
+2026-12-16 19:48:40,384 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-119
+2026-12-16 19:48:40,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-122
+2026-12-16 19:48:40,385 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-122
+2026-12-16 19:48:40,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-129
+2026-12-16 19:48:40,386 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-129
+2026-12-16 19:48:40,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-145
+2026-12-16 19:48:40,386 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-145
+2026-12-16 19:48:40,387 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-11
+2026-12-16 19:48:40,387 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-11
+2026-12-16 19:48:40,388 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-3
+2026-12-16 19:48:40,388 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-3
+2026-12-16 19:48:40,389 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-38
+2026-12-16 19:48:40,389 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-38
+2026-12-16 19:48:40,389 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-166
+2026-12-16 19:48:40,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-159
+2026-12-16 19:48:40,395 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-159
+2026-12-16 19:48:40,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-89
+2026-12-16 19:48:40,396 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-89
+2026-12-16 19:48:40,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-179
+2026-12-16 19:48:40,397 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-179
+2026-12-16 19:48:40,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-69
+2026-12-16 19:48:40,398 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-69
+2026-12-16 19:48:40,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-52
+2026-12-16 19:48:40,398 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-52
+2026-12-16 19:48:40,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-149
+2026-12-16 19:48:40,398 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-149
+2026-12-16 19:48:40,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-123
+2026-12-16 19:48:40,401 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-123
+2026-12-16 19:48:40,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-176
+2026-12-16 19:48:40,402 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-188
+2026-12-16 19:48:40,402 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-176
+2026-12-16 19:48:40,402 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-188
+2026-12-16 19:48:40,404 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-191
+2026-12-16 19:48:40,404 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-191
+2026-12-16 19:48:40,405 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-20
+2026-12-16 19:48:40,405 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-20
+2026-12-16 19:48:40,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-51
+2026-12-16 19:48:40,406 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-51
+2026-12-16 19:48:40,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-103
+2026-12-16 19:48:40,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-64
+2026-12-16 19:48:40,406 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-103
+2026-12-16 19:48:40,407 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-64
+2026-12-16 19:48:40,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-108
+2026-12-16 19:48:40,407 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-108
+2026-12-16 19:48:40,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-57
+2026-12-16 19:48:40,408 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-57
+2026-12-16 19:48:40,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-47
+2026-12-16 19:48:40,408 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-47
+2026-12-16 19:48:40,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-163
+2026-12-16 19:48:40,409 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-163
+2026-12-16 19:48:40,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-50
+2026-12-16 19:48:40,409 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-50
+2026-12-16 19:48:40,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-59
+2026-12-16 19:48:40,410 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-59
+2026-12-16 19:48:40,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-86
+2026-12-16 19:48:40,410 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-86
+2026-12-16 19:48:40,412 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-130
+2026-12-16 19:48:40,413 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-66
+2026-12-16 19:48:40,413 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-130
+2026-12-16 19:48:40,413 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-66
+2026-12-16 19:48:40,414 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-158
+2026-12-16 19:48:40,414 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-158
+2026-12-16 19:48:40,414 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-164
+2026-12-16 19:48:40,414 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-164
+2026-12-16 19:48:40,414 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-148
+2026-12-16 19:48:40,414 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-148
+2026-12-16 19:48:40,414 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-196
+2026-12-16 19:48:40,414 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-196
+2026-12-16 19:48:40,417 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-169
+2026-12-16 19:48:40,417 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-169
+2026-12-16 19:48:40,417 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-137
+2026-12-16 19:48:40,417 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-137
+2026-12-16 19:48:40,417 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-91
+2026-12-16 19:48:40,417 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-91
+2026-12-16 19:48:40,418 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-177
+2026-12-16 19:48:40,418 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-177
+2026-12-16 19:48:40,418 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-37
+2026-12-16 19:48:40,418 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-37
+2026-12-16 19:48:40,418 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-190
+2026-12-16 19:48:40,418 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-190
+2026-12-16 19:48:40,418 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-97
+2026-12-16 19:48:40,418 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-97
+2026-12-16 19:48:40,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-78
+2026-12-16 19:48:40,420 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-78
+2026-12-16 19:48:40,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-65
+2026-12-16 19:48:40,420 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-65
+2026-12-16 19:48:40,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-124
+2026-12-16 19:48:40,421 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-124
+2026-12-16 19:48:40,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-49
+2026-12-16 19:48:40,421 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-49
+2026-12-16 19:48:40,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-118
+2026-12-16 19:48:40,422 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-118
+2026-12-16 19:48:40,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-138
+2026-12-16 19:48:40,422 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-138
+2026-12-16 19:48:40,423 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-128
+2026-12-16 19:48:40,423 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-128
+2026-12-16 19:48:40,423 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-193
+2026-12-16 19:48:40,423 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-193
+2026-12-16 19:48:40,424 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-75
+2026-12-16 19:48:40,424 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-75
+2026-12-16 19:48:40,424 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-167
+2026-12-16 19:48:40,424 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-167
+2026-12-16 19:48:40,424 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-161
+2026-12-16 19:48:40,424 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-161
+2026-12-16 19:48:40,430 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-125
+2026-12-16 19:48:40,430 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-125
+2026-12-16 19:48:40,430 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-126
+2026-12-16 19:48:40,430 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-126
+2026-12-16 19:48:40,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-184
+2026-12-16 19:48:40,432 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-184
+2026-12-16 19:48:40,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-131
+2026-12-16 19:48:40,433 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-131
+2026-12-16 19:48:40,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-109
+2026-12-16 19:48:40,433 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-109
+2026-12-16 19:48:40,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-104
+2026-12-16 19:48:40,434 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-104
+2026-12-16 19:48:40,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-115
+2026-12-16 19:48:40,434 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-115
+2026-12-16 19:48:40,435 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-85
+2026-12-16 19:48:40,435 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-85
+2026-12-16 19:48:40,435 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-170
+2026-12-16 19:48:40,436 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-170
+2026-12-16 19:48:40,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-114
+2026-12-16 19:48:40,436 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-114
+2026-12-16 19:48:40,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-133
+2026-12-16 19:48:40,437 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-133
+2026-12-16 19:48:40,437 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-132
+2026-12-16 19:48:40,437 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-132
+2026-12-16 19:48:40,438 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-105
+2026-12-16 19:48:40,438 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-105
+2026-12-16 19:48:40,438 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-151
+2026-12-16 19:48:40,438 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-151
+2026-12-16 19:48:40,438 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-178
+2026-12-16 19:48:40,438 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-178
+2026-12-16 19:48:40,439 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-152
+2026-12-16 19:48:40,439 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-152
+2026-12-16 19:48:40,439 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-135
+2026-12-16 19:48:40,439 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-135
+2026-12-16 19:48:40,439 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-171
+2026-12-16 19:48:40,439 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-171
+2026-12-16 19:48:40,440 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-153
+2026-12-16 19:48:40,440 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-153
+2026-12-16 19:48:40,440 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-172
+2026-12-16 19:48:40,441 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-172
+2026-12-16 19:48:40,441 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-144
+2026-12-16 19:48:40,441 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-144
+2026-12-16 19:48:40,441 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-173
+2026-12-16 19:48:40,441 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-173
+2026-12-16 19:48:40,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-154
+2026-12-16 19:48:40,442 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-154
+2026-12-16 19:48:40,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-197
+2026-12-16 19:48:40,442 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-197
+2026-12-16 19:48:40,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-180
+2026-12-16 19:48:40,443 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-180
+2026-12-16 19:48:40,447 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-192
+2026-12-16 19:48:40,447 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-192
+2026-12-16 19:48:40,448 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Menu 1-185
+2026-12-16 19:48:40,448 INFO o.a.j.t.JMeterThread: Thread finished: Menu 1-185
+2026-12-16 19:48:40,448 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-16 19:48:40,454 INFO o.a.j.r.Summariser: summary +  12269 in 00:00:10 = 1173.8/s Avg:    69 Min:    22 Max:   339 Err:     0 (0.00%) Active: 0 Started: 200 Finished: 200
+2026-12-16 19:48:40,455 INFO o.a.j.r.Summariser: summary =  31443 in 00:00:30 = 1042.5/s Avg:    72 Min:     3 Max:   472 Err:     0 (0.00%)
+2026-12-16 19:48:40,455 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-16 19:48:40,455 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-16 19:48:40,494 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-16 19:48:41,343 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-16 19:48:41,343 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-16 19:48:41,344 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-16 19:48:41,344 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-16 19:48:41,359 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-16 19:48:41,361 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-16 19:48:41,361 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-16 19:48:41,361 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-16 19:48:41,654 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-16 19:48:41,656 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-16 19:48:41,656 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-16 19:48:41,656 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-16 19:48:41,932 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-16 19:48:41,933 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 220101 samples
+2026-12-16 19:48:41,933 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-16 19:48:41,933 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-16 19:48:41,934 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-16 19:48:41,935 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-16 19:48:41,936 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-16 19:48:41,936 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-16 19:48:41,943 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-16 19:48:41,944 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-16 19:48:41,944 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-16 19:48:41,944 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-16 19:48:41,944 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 471645 samples
+2026-12-16 19:48:41,944 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 94329 samples
+2026-12-16 19:48:41,945 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 31443 samples
+2026-12-16 19:48:41,945 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 31443 samples produced in 1s 423 ms on channel 0
+2026-12-16 19:48:41,945 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-16 19:48:42,087 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-12-16 19:48:42,087 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-16 19:48:42,088 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-16 19:48:42,090 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-16 19:48:42,091 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales\html-200\statistics.json
+2026-12-16 19:48:42,151 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-16 19:48:42,154 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales\html-200
+2026-12-16 19:48:42,263 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales\html-200, creating folder structure
+2026-12-16 19:48:42,266 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\Alfonsooo\ESPE\PRUEBAS\2P\Actividad en Clase JMeter\apache-jmeter-5.6.3\bin\report-template' to 'C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales\html-200', got message: C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales\html-200, found non empty folder with following content [C:\Alfonsooo\ESPE\PRUEBAS\2P\PROYECTO\evidencias_locales\html-200\statistics.json], will be ignored
+2026-12-16 19:48:42,644 INFO o.a.j.JMeter: Dashboard generated
