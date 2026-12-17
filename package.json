@@ -22,6 +22,15 @@
     "lint:clientes": "npm --workspace=backend run lint:clientes",
     "lint:clientes:fix": "npm --workspace=backend run lint:clientes:fix",
     "lint:platos": "npm --workspace=backend run lint:platos",
-    "lint:platos:fix": "npm --workspace=backend run lint:platos:fix"
+    "lint:platos:fix": "npm --workspace=backend run lint:platos:fix",
+    "test:e2e": "playwright test",
+    "test:e2e:chromium": "playwright test --project=chromium",
+    "test:e2e:firefox": "playwright test --project=firefox",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
   }
 }
